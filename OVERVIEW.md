@@ -17,7 +17,7 @@ Each connected client tracks whether it is focused and which agent tab is active
 
 After enabling the plugin on a host, open Settings → Plugins → Smart Notifications to review your toggles, preview the sound, and send a test notification.
 
-To avoid duplicate notifications, leave Paseo's built-in "Agent finished" event turned off in Settings → Notifications when using this plugin for finished-turn alerts.
+To avoid duplicate notifications, turn off the matching built-in events in Settings → Notifications (Agent finished, Agent errored, and Agent needs permission if enabled in this plugin).
 
 ## Capabilities and settings
 

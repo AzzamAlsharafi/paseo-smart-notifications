@@ -2,6 +2,8 @@
 
 Cross-platform notifications for [Paseo](https://paseo.sh) with a built-in chime, true window-focus suppression, per-turn client routing, and subagent gating — without changing your OS or desktop environment's global notification settings.
 
+![Smart Notifications settings](assets/screenshot-settings.png)
+
 ## Features
 
 - **Cross-platform chime without OS tweaks:** Plays a bundled, original **Gentle Alert** WAV chime through Paseo's built-in audio API so notifications are audible even on Linux desktops (KDE Plasma, GNOME, Wayland, etc.) where generic Electron/libnotify notifications are silent by default. Optionally point to any custom `.wav`, `.mp3`, `.ogg`, or `.oga` file on the daemon host.
@@ -25,7 +27,7 @@ Or install from a local checkout:
 paseo plugin install /absolute/path/to/paseo-notify-plugin
 ```
 
-> **Tip:** To avoid duplicate alerts, leave Paseo's built-in **Agent finished** toggle turned off in **Settings → Notifications** while using Smart Notifications for finished-turn alerts.
+> **Tip:** To avoid duplicate alerts, turn off the matching built-in events in Paseo's **Settings → Notifications** (**Agent finished**, **Agent errored**, and **Agent needs permission** if you enable it in this plugin).
 
 ## Settings
 
