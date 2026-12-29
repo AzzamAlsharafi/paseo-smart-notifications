@@ -47,5 +47,5 @@ paseo plugin reload paseo-notify-plugin
 
 ## License
 
-- Source code: [Apache-2.0](LICENSE)
-- Bundled sound asset (`assets/sounds/alert.wav`): original work under Apache-2.0 / CC0-1.0
+- Source code: [MIT](LICENSE)
+- Bundled sound asset (`assets/sounds/alert.wav`): original work under MIT / CC0-1.0

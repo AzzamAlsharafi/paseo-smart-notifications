@@ -11,7 +11,7 @@ Each connected client tracks whether it is focused and which agent tab is active
 - Desktop-initiated turns notify only the desktop client that started the turn, unless that client is focused on that exact chat. Notifications still fire when you switch to another chat, minimize Paseo, Alt-Tab away, or stay idle for more than three minutes, and do not fire if that desktop client has been closed.
 - Mobile-initiated turns notify on mobile unless the mobile app is already in the foreground on that chat.
 - When subagent gating is enabled, subagents do not send notifications, and a main agent waits until none of its child Paseo subagents are still running or initializing before sending one final notification to the original initiating client (background shell commands, terminals, and workspace scripts are ignored).
-- Chimes are played through Paseo's built-in cross-platform audio API using the bundled original Gentle Alert WAV sound (Apache-2.0 / CC0-1.0) so audio works consistently across Linux desktop environments, macOS, and Windows.
+- Chimes are played through Paseo's built-in cross-platform audio API using the bundled original Gentle Alert WAV sound (MIT / CC0-1.0) so audio works consistently across Linux desktop environments, macOS, and Windows.
 
 ## Setup
 

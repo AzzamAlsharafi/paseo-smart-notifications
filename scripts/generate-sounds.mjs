@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Regenerates assets/sounds/alert.wav (original Gentle Alert chime, Apache-2.0 / CC0-1.0).
+ * Regenerates assets/sounds/alert.wav (original Gentle Alert chime, MIT / CC0-1.0).
  * Run with: node scripts/generate-sounds.mjs
  */
 import { mkdirSync, writeFileSync } from "node:fs";
