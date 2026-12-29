@@ -1,0 +1,12 @@
+{
+  "id": "paseo-notify-plugin",
+  "name": "Smart Notifications",
+  "description": "Cross-platform Paseo notifications with a built-in chime, true window-focus suppression, per-turn client routing, and subagent gating.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/screenshot-settings.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.22.4"
+  }
+}
