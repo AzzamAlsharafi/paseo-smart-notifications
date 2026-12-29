@@ -4,6 +4,10 @@
   "license": "MIT",
   "private": true,
   "description": "Cross-platform Paseo notifications with a built-in chime, true window-focus suppression, per-turn client routing, and subagent gating.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AzzamAlsharafi/paseo-smart-notifications.git"
+  },
   "files": [
     "paseo-plugin.json",
     "OVERVIEW.md",

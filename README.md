@@ -18,7 +18,7 @@ Cross-platform notifications for [Paseo](https://paseo.sh) with a built-in chime
 Install from the Paseo plugin registry (once listed) or directly from GitHub:
 
 ```bash
-paseo plugin add git:<your-github-username>/paseo-notify-plugin
+paseo plugin add git:AzzamAlsharafi/paseo-smart-notifications
 ```
 
 Or install from a local checkout:
